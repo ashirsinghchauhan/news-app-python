@@ -1,2 +1,15 @@
-# news-app-python
-A simple Python command-line application that fetches and displays the latest news articles by topic using the NewsAPI.
+# News App (Python)
+
+A simple command-line news fetcher built with Python and NewsAPI.
+
+## Setup
+1. Install `requests`:
+   ```bash
+   pip install requests
+   ```
+2. Get a free API key from [NewsAPI](https://newsapi.org/) and replace `"YOUR_NEWSAPI_KEY"` in `Main.py`.
+
+## Run
+```bash
+python Main.py
+```
